@@ -2,6 +2,8 @@
 
 Personal Neovim configuration built on [lazy.nvim](https://github.com/folke/lazy.nvim), themed with [Oxocarbon](https://github.com/nyoom-engineering/oxocarbon.nvim).
 
+<img width="1863" height="482" alt="image" src="https://github.com/user-attachments/assets/fe362095-d0f9-416d-8801-dbf5009bf9af" />
+
 - **UI:** nvim-tree (file tree), bufferline (tabs with diagnostics), lualine + nvim-navic (statusline with breadcrumbs), indent-blankline
 - **LSP:** clangd (C/C++) and rust-analyzer (Rust) via Neovim's built-in `vim.lsp.config`, with inlay hints
 - **Portable:** works on macOS, Linux and Windows; language servers are only enabled if installed
