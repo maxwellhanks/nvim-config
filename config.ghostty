@@ -1,0 +1,16 @@
+# Theme
+theme = oxocarbon
+
+# Window dimensions
+window-width = 130
+window-height = 40
+
+# Font
+font-family = JetBrainsMono
+
+# Transparency
+background-opacity = 1
+background-blur = true
+
+# Apply transparency to explicitly coloured terminal cells
+background-opacity-cells = true
